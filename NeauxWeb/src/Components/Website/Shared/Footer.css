@@ -1,0 +1,24 @@
+#FOOTER-Body {
+    background: #030303;
+    bottom: 0;
+    color: #333;
+    font-family: Moldiv, Ariel;
+    font-size: 15px;
+    height: 20px;
+    padding: 10px;
+    position: fixed;
+    
+    text-align: center;
+    width: 100%;
+}
+
+#FOOTER-Body p {
+    margin: 2px 0;
+    padding: 0;
+}
+
+#FOOTER-Body span {
+    font-family: Metric-M, Ariel;
+    margin: 0;
+    padding: 0;
+}

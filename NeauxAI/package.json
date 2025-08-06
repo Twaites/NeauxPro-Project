@@ -1,0 +1,47 @@
+{
+  "name": "neauxai",
+  "version": "3.0.0",
+  "description": "Neaux AI Engine for NeauxPro's Channel, Website and More",
+  "main": "NeauxAI.js",
+  "dependencies": {
+    "axios": "^0.21.0",
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "get-urls": "^10.0.0",
+    "node-cache": "^5.1.2",
+    "nodemailer": "^6.6.2",
+    "pg": "^8.5.1",
+    "socket.io": "^4.1.2",
+    "streamlabs-ws-client": "^1.0.0",
+    "tiny-queue": "^0.2.1",
+    "twitch-irc-lite": "^1.0.4",
+    "twitchps": "^1.6.0",
+    "twitter-lite": "^1.1.0",
+    "ytube-api": "^1.4.5"
+  },
+  "scripts": {
+    "start": "node NeauxAI.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Twaites/NeauxAI.git"
+  },
+  "author": "Kory Twaites",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Twaites/NeauxAI/issues"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

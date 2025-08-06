@@ -1,0 +1,47 @@
+#CHARITY-Body p {
+    font-size: 18px;
+    padding-bottom: 10px;
+}
+
+#CHARITY-Campaign {
+    background-color: #2c2c2c;
+    margin-bottom: 30px;
+}
+
+#CHARITY-Campaign a {
+    color: #7ac3ff;
+    text-decoration: underline;
+    font-family: Metric-R;
+    font-size: 15px;
+}
+
+#CHARITY-Campaign div {
+    padding: 8px;
+}
+
+#CHARITY-Campaign p {
+    padding: 0px 8px 10px 8px;
+    margin-top: 0;
+    
+}
+
+#CHARITY-Campaign-Title {
+    background-color: #000;
+    color: #7ac3ff;
+    font-family: Moldiv;
+    font-size: 20px;
+}
+
+#CHARITY-Campaign-Raised {
+    background-color: #008cff;
+    float: right;
+    font-family: LOGX10;
+    font-size: 22px;
+    position: relative;
+}
+
+div#CHARITY-Campaign-Info {
+    font-family: Metric-R;
+    font-size: 17px;
+    padding: 10px 8px 15px 8px;
+}

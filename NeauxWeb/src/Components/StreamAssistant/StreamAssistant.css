@@ -1,0 +1,185 @@
+#SA-Body {
+    background-color: #171717;
+    color: #f5f5f5;
+    font-family: arial;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    top: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    overflow: scroll;
+}
+
+#SA-Body h3 {
+    font-family: Arial;
+    font-size: 1.17em;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+fieldset {
+    margin-bottom: 10px;
+    border: 2px solid #004c8c;
+    border-radius: 3px;
+    width: 95%;
+}
+
+legend {
+    font-size: 16px;
+    font-weight: bold;
+    background: #004c8c;
+    border-radius: 3px;
+    padding: 4px 10px 4px 10px;
+    margin-bottom: 3px;
+}
+
+textarea {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    padding: 4px;
+}
+
+#SA-Status {
+    position: absolute;
+    top: 12px;
+    left: 285px;
+    font-size: 10px;
+}
+
+#SA-ChatPinger {
+    width: 30%;
+    height: 115px;
+    border: 2px solid #004c8c;
+    border-radius: 3px;
+    font-size: 14px;
+    display: inline;
+}
+
+#SA-ChatPinger p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#SA-CustomTweet {
+    height: 115px;
+    width: 30%;
+    display: inline;
+}
+
+#SA-CustomTweet textarea {
+    height: 55px;
+    width: 98%;
+    background-color: #171717;
+    color: #f5f5f5;
+    resize: none;
+}
+
+#SA-CustomTweet button {
+    display: block;
+}
+
+#SA-Quote {
+    height: 115px;
+    width: 30%;
+    display: inline;
+}
+
+#SA-Quote textarea {
+    height: 55px;
+    width: 98%;
+    background-color: #171717;
+    color: #f5f5f5;
+    resize: none;
+}
+
+#SA-Quote button {
+    display: block;
+}
+
+#SA-EventWrap {
+    border-radius: 4px;
+    background-color: #252525;
+    margin-bottom: 8px;
+}
+
+#SA-EventTitle {
+    padding-top: 7px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    background-color: #3b3b3b;
+    height: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#SA-EventBadge {
+    padding: 2px;
+    border-radius: 5px;
+    margin: 7px;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+#SA-EventData {
+    margin-top: -3px;
+    padding: 4px;
+    border-radius: 5px;
+    margin-right: 8px;
+    font-size: 18px;
+    font-weight: normal;
+    background-color: #252525;
+    color: #eeeeee;
+    float: right;
+}
+
+#SA-EventMsg {
+    display: block;
+    margin: 0;
+    padding: 5px;
+    font-size: 16px;
+    padding-left: 7px;
+}
+
+.yellow {
+    background-color: #FFCA3A;
+}
+
+.orange {
+    background-color: #FF680A;
+}
+
+.green {
+    background-color: #8AC926;
+}
+
+.blue {
+    background-color: #1982C4;
+}
+
+.purple {
+    background-color: #6A4C93;
+}
+
+.red {
+    background-color: #FF595E;
+}
+
+.grey {
+    background-color: #cccccc;
+}
+
+.connected {
+    color: #008cff;
+}
+
+.disconnected {
+    color: red;
+}
+
+.no-msg {
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}

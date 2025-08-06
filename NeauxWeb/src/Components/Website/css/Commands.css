@@ -1,0 +1,46 @@
+#COMMANDS-Body {
+    font-family: Metric-R, Arial;
+    color: #ccc;
+    font-size: 18px;
+}
+
+#COMMANDS-Body table {
+    border-spacing: 0;
+    width: 100%;
+}
+
+#COMMANDS-Body tr {
+    text-align: left;
+}
+
+#COMMANDS-Body thead tr {
+    background: #003d6e;
+}
+
+#COMMANDS-Body thead th {
+    padding: 7px;
+}
+
+#COMMANDS-Body tbody tr:nth-of-type(even) {
+    background: #222;
+}
+
+#COMMANDS-BotCmdsTable tbody td {
+    padding: 5px 5px 5px 7px;
+}
+
+#COMMANDS_MOBILE-BotCmdsTable tbody td {
+    padding: 5px 7px 5px 9px;
+}
+
+#COMMANDS_MOBILE-BotCmdsTable td {
+    display: flexbox;
+    max-width: 250px;
+    word-wrap: break-word;
+}
+
+#COMMANDS_MOBILE-BotCmdsTable td:first {
+    display: flexbox;
+    max-width: 50px;
+    word-wrap: break-word;
+}

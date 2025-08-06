@@ -1,0 +1,22 @@
+#CHARITY_SPONSORS {
+    margin: 0;
+}
+
+#CHARITY_SPONSORS-Text{
+    top: 0;
+    left: 0;
+    width: 350px;
+    float: left;
+    position: absolute;
+
+}
+
+#CHARITY_SPONSORS-Text p {
+    margin:0;
+    text-align: center;
+    color: #171717;
+    font-family: Moldiv;
+    font-size: 26px;
+    overflow: hidden;
+    text-shadow: 2px 2px 5px #004c8cb7;
+}

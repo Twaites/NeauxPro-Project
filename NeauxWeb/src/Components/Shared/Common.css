@@ -1,0 +1,41 @@
+html, body {
+    width: 100%;
+    height: 100%;
+    padding: 0px;
+    margin: 0;
+    top: 0;
+}
+
+#root{
+    min-height: 100%;
+}
+
+@font-face {
+    font-family: "Cone";
+    src: url(./Fonts/Cone.ttf);
+}
+
+@font-face {
+    font-family: "LOGX10";
+    src: url(./Fonts/LOGX10-Regular.woff);
+}
+
+@font-face {
+    font-family: "Metric-M";
+    src: url(./Fonts/Metric-Medium.ttf);
+}
+
+@font-face {
+    font-family: "Metric-R";
+    src: url(./Fonts/Metric-Regular.otf);
+}
+
+@font-face {
+    font-family: "Metric-T";
+    src: url(./Fonts/Metric-Thin.ttf);
+}
+
+@font-face {
+    font-family: "Moldiv";
+    src: url(./Fonts/Moldiv.otf);
+}

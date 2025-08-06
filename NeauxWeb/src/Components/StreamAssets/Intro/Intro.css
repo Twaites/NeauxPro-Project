@@ -1,0 +1,56 @@
+#INTRO-Body {
+    background-color: #000;
+    font-family: Moldiv, arial;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    top: 0;
+}
+
+#INTRO-Wrapper {
+}
+
+.INTRO-Player {
+    float: left;
+}
+
+#INTRO-Countdown {
+    position: absolute;
+    opacity: 0;
+}
+
+
+#INTRO-Countdown p {
+    color: #008cff;
+    font-size: 160px;
+    font-family: LOGX10;
+    text-shadow: 5px 5px 5px #000;
+    margin-top: 460px;
+    text-align: center;
+    width: 1920px;
+}
+
+#ColorBar {
+    background-color: #ff6100;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 15px;
+    height: 1080px;
+}
+
+#INTRO-PixelGradient {
+    float: left;
+    --height: 32px;
+    overflow: hidden;
+    padding-left: 50PX;
+    width: 32px;
+}
+
+#INTRO-PixelGradient div {
+    background-color: #008cff;
+    float: left;
+    height: 2px;
+    width: 2px;
+}

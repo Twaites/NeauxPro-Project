@@ -1,0 +1,109 @@
+html, body {
+    background-color: #171717;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+}
+
+#TELESTRATOR-VideoControls {
+    color: white;
+    margin: 15px 0 5px 97px;
+    height: 50px;
+}
+
+#TELESTRATOR-VideoControls button {
+    border: none;
+    background-color: #7ac3ff;
+    float: left;
+    padding: 2px 7px 0 7px;
+}
+
+#TELESTRATOR-VideoControls-SpeedControls p {
+    font-size: 12px;
+    margin: 0 0 5px 0;
+    padding: 0;
+}
+
+#TELESTRATOR-VideoControls-SpeedControls {
+    text-align: center;
+    margin-left: 10px;
+    width: 75px;
+    float: left;
+}
+
+#TELESTRATOR-VideoControls-SpeedControls button {
+    margin-left: 3px;
+    padding: 2px 7px 0 7px;
+}
+
+#TELESTRATOR-VideoControls-VideoFile {}
+
+#TELESTRATOR-VideoControls-VideoFile input {
+    margin: -5px 0 0 10px;
+    font-size: 22px;
+    color: white;
+    background-color: #171717;
+    border: none;
+    border-bottom: 2px solid #008cff;
+    width: 1130px;
+}
+
+#TELESTRATOR-VideoControls-SeekBar input {
+    margin: 5px 0px 0 10px;
+    width: 1130px;
+}
+
+#TELESTRATOR-Toolbox {
+    float: left;
+    margin-left: 5px;
+    width: 82px;
+}
+
+#TELESTRATOR-Toolbox p {
+    color: white;
+}
+
+#TELESTRATOR-Toolbox button {
+    border: none;
+    background-color: #7ac3ff;
+    margin: 1px;
+    padding: 2px 7px 0 7px;
+}
+
+#TELESTRATOR-Toolbox .TELESTRATOR-SelectedButton {
+    background-color: #008cff;
+}
+
+#TELESTRATOR-Toolbox .TELESTRATOR-ExtendButton {
+    width: 80px;
+}
+
+#TELESTRATOR-ColorPicker {
+    margin-left: -3px;
+}
+
+#TELESTRATOR-ColorPicker .TELESTRATOR-color-preview {
+    margin: 5px 4px;
+    height: 20px;
+    width: 80px;
+    text-align: center;
+}
+
+.TELESTRATOR-MuteStatus {
+    text-align: center;
+    margin-top: 5px;
+}
+
+#TELESTRATOR-MediaWrapper {
+    margin-left: 10px;
+    float: left;
+}
+
+#TELESTRATOR-Sketch {
+    float: left;
+    position: absolute;
+}
+
+#TELESTRATOR-Video {
+    float: left;
+    position: absolute;
+}

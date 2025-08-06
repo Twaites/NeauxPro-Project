@@ -1,0 +1,13 @@
+#MINALERTS-PointsWrapper {
+    height: 60px;
+    position: absolute;
+    width: 455px;
+    top: 165px;
+    left: 1475px;
+}
+
+div#MINALERTS-EventsWrapper{
+    position: absolute;
+    top: 955px;
+    left: 960px;
+}
